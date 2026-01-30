@@ -1,5 +1,8 @@
 ## Hi there 👋
-
+- 🔭 I’m currently working on embedded systems, coding with C, golang & python.
+- 🌱 I’m currently learning bluetooth connectivity for a cafe menu order system.
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
 <!--
 **Tikkanen-Antti/Tikkanen-Antti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
